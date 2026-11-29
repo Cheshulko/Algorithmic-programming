@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1135
+- [LeetCode](#leetcode) — 1136
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -997,7 +997,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Hard</b> (170)</summary>
+<summary><b>Hard</b> (171)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1090,6 +1090,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1964 | [Find the Longest Valid Obstacle Course at Each Position](https://leetcode.com/problems/find-the-longest-valid-obstacle-course-at-each-position) | [Rust](Leetcode/FindtheLongestValidObstacleCourseatEachPosition.rs) |
 | 1970 | [Last Day Where You Can Still Cross](https://leetcode.com/problems/last-day-where-you-can-still-cross) | [C++](Leetcode/LastDayWhereYouCanStillCross.cpp), [Rust](Leetcode/LastDayWhereYouCanStillCross.rs) |
 | 2050 | [Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii) | [Rust](Leetcode/ParallelCoursesIII.rs) |
+| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests) | [Rust](Leetcode/ProcessRestrictedFriendRequests.rs) |
 | 2092 | [Find All People With Secret](https://leetcode.com/problems/find-all-people-with-secret) | [C++](Leetcode/FindAllPeopleWithSecret.cpp), [Rust](Leetcode/FindAllPeopleWithSecret.rs) |
 | 2106 | [Maximum Fruits Harvested After at Most K Steps](https://leetcode.com/problems/maximum-fruits-harvested-after-at-most-k-steps) | [Rust](Leetcode/MaximumFruitsHarvestedAfteratMostKSteps.rs) |
 | 2127 | [Maximum Employees to Be Invited to a Meeting](https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting) | [Rust](Leetcode/MaximumEmployeestoBeInvitedtoaMeeting.rs) |
