@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1136
+- [LeetCode](#leetcode) — 1137
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -342,7 +342,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (647)</summary>
+<summary><b>Medium</b> (648)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -586,6 +586,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1344 | [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock) | [Rust](Leetcode/AngleBetweenHandsofaClock.rs) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers) | [Rust](Leetcode/ProductoftheLastKNumbers.rs) |
 | 1353 | [Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended) | [Rust](Leetcode/MaximumNumberofEventsThatCanBeAttended.rs) |
+| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [Rust](Leetcode/ApplyDiscountEverynOrders.rs) |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters) | [C++](Leetcode/NumberofSubstringsContainingAllThreeCharacters.cpp), [Rust](Leetcode/NumberofSubstringsContainingAllThreeCharacters.rs) |
 | 1361 | [Validate Binary Tree Nodes](https://leetcode.com/problems/validate-binary-tree-nodes) | [Rust](Leetcode/ValidateBinaryTreeNodes.rs) |
 | 1367 | [Linked List in Binary Tree](https://leetcode.com/problems/linked-list-in-binary-tree) | [C++](Leetcode/LinkedListinBinaryTree.cpp) |
