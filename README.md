@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1138
+- [LeetCode](#leetcode) — 1139
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -342,7 +342,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (649)</summary>
+<summary><b>Medium</b> (650)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -562,6 +562,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1171 | [Remove Zero Sum Consecutive Nodes from Linked List](https://leetcode.com/problems/remove-zero-sum-consecutive-nodes-from-linked-list) | [C++](Leetcode/RemoveZeroSumConsecutiveNodesfromLinkedList.cpp) |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses) | [C++](Leetcode/ReverseSubstringsBetweenEachPairofParentheses.cpp), [Rust](Leetcode/ReverseSubstringsBetweenEachPairofParentheses.rs) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [Rust](Leetcode/UglyNumberIII.rs) |
+| 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps) | [Rust](Leetcode/SmallestStringWithSwaps.rs) |
 | 1208 | [Get Equal Substrings Within Budget](https://leetcode.com/problems/get-equal-substrings-within-budget) | [Rust](Leetcode/GetEqualSubstringsWithinBudget.rs) |
 | 1218 | [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference) | [Rust](Leetcode/LongestArithmeticSubsequenceofGivenDifference.rs) |
 | 1219 | [Path with Maximum Gold](https://leetcode.com/problems/path-with-maximum-gold) | [Rust](Leetcode/PathwithMaximumGold.rs) |
