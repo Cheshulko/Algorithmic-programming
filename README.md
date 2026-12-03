@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1139
+- [LeetCode](#leetcode) — 1140
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -1000,7 +1000,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Hard</b> (171)</summary>
+<summary><b>Hard</b> (172)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1047,6 +1047,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1095 | [Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array) | [Rust](Leetcode/FindinMountainArray.rs) |
 | 1096 | [Brace Expansion II](https://leetcode.com/problems/brace-expansion-ii) | [Rust](Leetcode/BraceExpansionII.rs) |
 | 1106 | [Parsing A Boolean Expression](https://leetcode.com/problems/parsing-a-boolean-expression) | [Rust](Leetcode/ParsingABooleanExpression.rs) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies) | [Rust](Leetcode/SortItemsbyGroupsRespectingDependencies.rs) |
 | 1220 | [Count Vowels Permutation](https://leetcode.com/problems/count-vowels-permutation) | [Rust](Leetcode/CountVowelsPermutation.rs) |
 | 1235 | [Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling) | [Rust](Leetcode/MaximumProfitinJobScheduling.rs) |
 | 1255 | [Maximum Score Words Formed by Letters](https://leetcode.com/problems/maximum-score-words-formed-by-letters) | [Rust](Leetcode/MaximumScoreWordsFormedbyLetters.rs) |
