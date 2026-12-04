@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1140
+- [LeetCode](#leetcode) — 1141
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -16,7 +16,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 ## LeetCode
 
 <details>
-<summary><b>Easy</b> (318)</summary>
+<summary><b>Easy</b> (319)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -336,6 +336,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping) | [Rust](Leetcode/WeightedWordMapping.rs) |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range) | [Rust](Leetcode/CountCommasinRange.rs) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | [Rust](Leetcode/ConstructUniformParityArrayI.rs) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | [Rust](Leetcode/FirstMatchingCharacterFromBothEnds.rs) |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i) | [Rust](Leetcode/SmallestStableIndexI.rs) |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path) | [Rust](Leetcode/CreateGridWithExactlyOnePath.rs) |
 
