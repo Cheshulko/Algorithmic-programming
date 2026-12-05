@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1141
+- [LeetCode](#leetcode) — 1142
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -343,7 +343,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (650)</summary>
+<summary><b>Medium</b> (651)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -952,6 +952,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3546 | [Equal Sum Grid Partition I](https://leetcode.com/problems/equal-sum-grid-partition-i) | [Rust](Leetcode/EqualSumGridPartitionI.rs) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum) | [Rust](Leetcode/MinimumSwapstoSortbyDigitSum.rs) |
 | 3558 | [Number of Ways to Assign Edge Weights I](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i) | [Rust](Leetcode/NumberofWaystoAssignEdgeWeightsI.rs) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [Rust](Leetcode/ResultingStringAfterAdjacentRemovals.rs) |
 | 3567 | [Minimum Absolute Difference in Sliding Submatrix](https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix) | [Rust](Leetcode/MinimumAbsoluteDifferenceinSlidingSubmatrix.rs) |
 | 3568 | [Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom) | [Rust](Leetcode/MinimumMovestoCleantheClassroom.rs) |
 | 3573 | [Best Time to Buy and Sell Stock V](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-v) | [Rust](Leetcode/BestTimetoBuyandSellStockV.rs) |
