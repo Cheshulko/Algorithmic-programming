@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1142
+- [LeetCode](#leetcode) — 1143
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -343,7 +343,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (651)</summary>
+<summary><b>Medium</b> (652)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -728,6 +728,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 2069 | [Walking Robot Simulation II](https://leetcode.com/problems/walking-robot-simulation-ii) | [Rust](Leetcode/WalkingRobotSimulationII.rs) |
 | 2070 | [Most Beautiful Item for Each Query](https://leetcode.com/problems/most-beautiful-item-for-each-query) | [Rust](Leetcode/MostBeautifulItemforEachQuery.rs), [Rust (bs)](Leetcode/MostBeautifulItemforEachQuery_bs.rs) |
 | 2075 | [Decode the Slanted Ciphertext](https://leetcode.com/problems/decode-the-slanted-ciphertext) | [Rust](Leetcode/DecodetheSlantedCiphertext.rs) |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [Rust](Leetcode/MinimumNumberofFoodBucketstoFeedtheHamsters.rs) |
 | 2090 | [K Radius Subarray Averages](https://leetcode.com/problems/k-radius-subarray-averages) | [Rust](Leetcode/KRadiusSubarrayAverages.rs) |
 | 2091 | [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array) | [Rust](Leetcode/RemovingMinimumandMaximumFromArray.rs) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list) | [Rust](Leetcode/DeletetheMiddleNodeofaLinkedList.rs) |
