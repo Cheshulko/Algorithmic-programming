@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1143
+- [LeetCode](#leetcode) — 1144
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -343,7 +343,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (652)</summary>
+<summary><b>Medium</b> (653)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -754,6 +754,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 2221 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array) | [Rust](Leetcode/FindTriangularSumofanArray.rs) |
 | 2225 | [Find Players With Zero or One Losses](https://leetcode.com/problems/find-players-with-zero-or-one-losses) | [Rust](Leetcode/FindPlayersWithZeroorOneLosses.rs) |
 | 2226 | [Maximum Candies Allocated to K Children](https://leetcode.com/problems/maximum-candies-allocated-to-k-children) | [Rust](Leetcode/MaximumCandiesAllocatedtoKChildren.rs) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference) | [Rust](Leetcode/MinimumAverageDifference.rs) |
 | 2257 | [Count Unguarded Cells in the Grid](https://leetcode.com/problems/count-unguarded-cells-in-the-grid) | [C++](Leetcode/CountUnguardedCellsintheGrid.cpp), [Rust](Leetcode/CountUnguardedCellsintheGrid.rs) |
 | 2265 | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree) | [C++](Leetcode/CountNodesEqualtoAverageofSubtree.cpp), [Rust](Leetcode/CountNodesEqualtoAverageofSubtree.rs) |
 | 2270 | [Number of Ways to Split Array](https://leetcode.com/problems/number-of-ways-to-split-array) | [Rust](Leetcode/NumberofWaystoSplitArray.rs) |
