@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1144
+- [LeetCode](#leetcode) — 1145
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -1004,7 +1004,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Hard</b> (172)</summary>
+<summary><b>Hard</b> (173)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1111,6 +1111,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom) | [Rust](Leetcode/NumberofFlowersinFullBloom.rs) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path) | [Rust](Leetcode/CheckifThereIsaValidParenthesesStringPath.rs) |
 | 2290 | [Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner) | [Rust](Leetcode/MinimumObstacleRemovaltoReachCorner.rs) |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement) | [Rust](Leetcode/MatchSubstringAfterReplacement.rs) |
 | 2302 | [Count Subarrays With Score Less Than K](https://leetcode.com/problems/count-subarrays-with-score-less-than-k) | [Rust](Leetcode/CountSubarraysWithScoreLessThanK.rs) |
 | 2322 | [Minimum Score After Removals on a Tree](https://leetcode.com/problems/minimum-score-after-removals-on-a-tree) | [Rust](Leetcode/MinimumScoreAfterRemovalsonaTree.rs) |
 | 2328 | [Number of Increasing Paths in a Grid](https://leetcode.com/problems/number-of-increasing-paths-in-a-grid) | [Rust](Leetcode/NumberofIncreasingPathsinaGrid.rs) |
