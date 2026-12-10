@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1145
+- [LeetCode](#leetcode) — 1146
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -343,7 +343,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (653)</summary>
+<summary><b>Medium</b> (654)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -761,6 +761,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 2275 | [Largest Combination With Bitwise AND Greater Than Zero](https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero) | [Rust](Leetcode/LargestCombinationWithBitwiseANDGreaterThanZero.rs) |
 | 2285 | [Maximum Total Importance of Roads](https://leetcode.com/problems/maximum-total-importance-of-roads) | [Rust](Leetcode/MaximumTotalImportanceofRoads.rs) |
 | 2294 | [Partition Array Such That Maximum Difference Is K](https://leetcode.com/problems/partition-array-such-that-maximum-difference-is-k) | [Rust](Leetcode/PartitionArraySuchThatMaximumDifferenceIsK.rs) |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array) | [Rust](Leetcode/ReplaceElementsinanArray.rs) |
 | 2300 | [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions) | [C++](Leetcode/SuccessfulPairsofSpellsandPotions.cpp), [Rust](Leetcode/SuccessfulPairsofSpellsandPotions.rs) |
 | 2311 | [Longest Binary Subsequence Less Than or Equal to K](https://leetcode.com/problems/longest-binary-subsequence-less-than-or-equal-to-k) | [Rust](Leetcode/LongestBinarySubsequenceLessThanorEqualtoK.rs) |
 | 2327 | [Number of People Aware of a Secret](https://leetcode.com/problems/number-of-people-aware-of-a-secret) | [Rust](Leetcode/NumberofPeopleAwareofaSecret.rs) |
