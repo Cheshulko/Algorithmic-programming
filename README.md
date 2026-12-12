@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1147
+- [LeetCode](#leetcode) — 1148
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -343,7 +343,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (655)</summary>
+<summary><b>Medium</b> (656)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -984,6 +984,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target) | [Rust](Leetcode/LexicographicallySmallestPermutationGreaterThanTarget.rs) |
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits) | [Rust](Leetcode/MaximizeSumofSquaresofDigits.rs) |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares) | [Rust](Leetcode/MaximumAlternatingSumofSquares.rs) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement) | [Rust](Leetcode/MaximumProductofThreeElementsAfterOneReplacement.rs) |
 | 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i) | [Rust](Leetcode/CountSubarraysWithMajorityElementI.rs) |
 | 3741 | [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii) | [Rust](Leetcode/MinimumDistanceBetweenThreeEqualElementsII.rs) |
 | 3742 | [Maximum Path Score in a Grid](https://leetcode.com/problems/maximum-path-score-in-a-grid) | [Rust](Leetcode/MaximumPathScoreinaGrid.rs) |
