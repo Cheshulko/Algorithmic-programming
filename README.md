@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1148
+- [LeetCode](#leetcode) — 1149
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -16,7 +16,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 ## LeetCode
 
 <details>
-<summary><b>Easy</b> (319)</summary>
+<summary><b>Easy</b> (320)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -191,6 +191,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | [Rust](Leetcode/FindCenterofStarGraph.rs) |
 | 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum) | [Rust](Leetcode/MaximumAscendingSubarraySum.rs) |
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array) | [Rust](Leetcode/SignoftheProductofanArray.rs) |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [Rust](Leetcode/ReplaceAllDigitswithCharacters.rs) |
 | 1848 | [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element) | [Rust](Leetcode/MinimumDistancetotheTargetElement.rs) |
 | 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals) | [C](Leetcode/SumofAllSubsetXORTotals.c), [Rust](Leetcode/SumofAllSubsetXORTotals.rs) |
 | 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation) | [Rust](Leetcode/DetermineWhetherMatrixCanBeObtainedByRotation.rs) |
