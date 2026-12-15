@@ -715,7 +715,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1975 | [Maximum Matrix Sum](https://leetcode.com/problems/maximum-matrix-sum) | [C++](Leetcode/MaximumMatrixSum.cpp), [Rust](Leetcode/MaximumMatrixSum.rs) |
 | 1976 | [Number of Ways to Arrive at Destination](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination) | [Rust](Leetcode/NumberofWaystoArriveatDestination.rs) |
 | 1980 | [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string) | [C++](Leetcode/FindUniqueBinaryString.cpp), [Rust](Leetcode/FindUniqueBinaryString.rs), [Rust (mex)](Leetcode/FindUniqueBinaryString_mex.rs) |
-| 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland) | [Rust](Leetcode/FindAllGroupsofFarmland.rs) |
+| 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland) | [C++](Leetcode/FindAllGroupsofFarmland.cpp), [Rust](Leetcode/FindAllGroupsofFarmland.rs) |
 | 2017 | [Grid Game](https://leetcode.com/problems/grid-game) | [Rust](Leetcode/GridGame.rs) |
 | 2028 | [Find Missing Observations](https://leetcode.com/problems/find-missing-observations) | [Rust](Leetcode/FindMissingObservations.rs) |
 | 2029 | [Stone Game IX](https://leetcode.com/problems/stone-game-ix) | [Rust](Leetcode/StoneGameIX.rs) |
