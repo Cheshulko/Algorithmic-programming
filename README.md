@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1150
+- [LeetCode](#leetcode) — 1151
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -344,7 +344,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (656)</summary>
+<summary><b>Medium</b> (657)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -987,6 +987,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares) | [Rust](Leetcode/MaximumAlternatingSumofSquares.rs) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement) | [Rust](Leetcode/MaximumProductofThreeElementsAfterOneReplacement.rs) |
 | 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i) | [Rust](Leetcode/CountSubarraysWithMajorityElementI.rs) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | [Rust](Leetcode/LongestNon-DecreasingSubarrayAfterReplacingatMostOneElement.rs) |
 | 3741 | [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii) | [Rust](Leetcode/MinimumDistanceBetweenThreeEqualElementsII.rs) |
 | 3742 | [Maximum Path Score in a Grid](https://leetcode.com/problems/maximum-path-score-in-a-grid) | [Rust](Leetcode/MaximumPathScoreinaGrid.rs) |
 | 3751 | [Total Waviness of Numbers in Range I](https://leetcode.com/problems/total-waviness-of-numbers-in-range-i) | [Rust](Leetcode/TotalWavinessofNumbersinRangeI.rs) |
