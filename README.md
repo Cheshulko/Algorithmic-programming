@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1151
+- [LeetCode](#leetcode) — 1152
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -344,7 +344,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (657)</summary>
+<summary><b>Medium</b> (658)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -997,6 +997,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3863 | [Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string) | [Rust](Leetcode/MinimumOperationstoSortaString.rs) |
 | 3867 | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs) | [Rust](Leetcode/SumofGCDofFormedPairs.rs) |
 | 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii) | [Rust](Leetcode/CountCommasinRangeII.rs) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element) | [Rust](Leetcode/LongestArithmeticSequenceAfterChangingAtMostOneElement.rs) |
 | 3876 | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii) | [Rust](Leetcode/ConstructUniformParityArrayII.rs) |
 | 3882 | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid) | [Rust](Leetcode/MinimumXORPathinaGrid.rs) |
 | 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii) | [Rust](Leetcode/SmallestStableIndexII.rs) |
