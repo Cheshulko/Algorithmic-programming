@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1152
+- [LeetCode](#leetcode) — 1153
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -16,7 +16,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 ## LeetCode
 
 <details>
-<summary><b>Easy</b> (320)</summary>
+<summary><b>Easy</b> (321)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -201,6 +201,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples) | [Rust](Leetcode/CountSquareSumTriples.rs) |
 | 1935 | [Maximum Number of Words You Can Type](https://leetcode.com/problems/maximum-number-of-words-you-can-type) | [Rust](Leetcode/MaximumNumberofWordsYouCanType.rs) |
 | 1957 | [Delete Characters to Make Fancy String](https://leetcode.com/problems/delete-characters-to-make-fancy-string) | [C++](Leetcode/DeleteCharacterstoMakeFancyString.cpp), [Rust](Leetcode/DeleteCharacterstoMakeFancyString.rs) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [Rust](Leetcode/CheckIfStringIsaPrefixofArray.rs) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word) | [Rust](Leetcode/NumberofStringsThatAppearasSubstringsinWord.rs) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph) | [Rust](Leetcode/FindifPathExistsinGraph.rs) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array) | [Rust](Leetcode/FindGreatestCommonDivisorofArray.rs) |
