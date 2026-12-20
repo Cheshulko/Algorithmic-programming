@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1153
+- [LeetCode](#leetcode) — 1154
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -345,7 +345,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (658)</summary>
+<summary><b>Medium</b> (659)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -735,6 +735,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 2091 | [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array) | [Rust](Leetcode/RemovingMinimumandMaximumFromArray.rs) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list) | [Rust](Leetcode/DeletetheMiddleNodeofaLinkedList.rs) |
 | 2101 | [Detonate the Maximum Bombs](https://leetcode.com/problems/detonate-the-maximum-bombs) | [Rust](Leetcode/DetonatetheMaximumBombs.rs) |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges) | [Rust](Leetcode/SumofSubarrayRanges.rs) |
 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | [Rust](Leetcode/AddingSpacestoaString.rs) |
 | 2110 | [Number of Smooth Descent Periods of a Stock](https://leetcode.com/problems/number-of-smooth-descent-periods-of-a-stock) | [Rust](Leetcode/NumberofSmoothDescentPeriodsofaStock.rs) |
 | 2115 | [Find All Possible Recipes from Given Supplies](https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies) | [Rust](Leetcode/FindAllPossibleRecipesfromGivenSupplies.rs) |
