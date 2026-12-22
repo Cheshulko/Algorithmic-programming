@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1155
+- [LeetCode](#leetcode) — 1156
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -16,7 +16,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 ## LeetCode
 
 <details>
-<summary><b>Easy</b> (321)</summary>
+<summary><b>Easy</b> (322)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -322,6 +322,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3516 | [Find Closest Person](https://leetcode.com/problems/find-closest-person) | [Rust](Leetcode/FindClosestPerson.rs) |
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits) | [Rust](Leetcode/MaximumProductofTwoDigits.rs) |
 | 3541 | [Find Most Frequent Vowel and Consonant](https://leetcode.com/problems/find-most-frequent-vowel-and-consonant) | [Rust](Leetcode/FindMostFrequentVowelandConsonant.rs) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters) | [Rust](Leetcode/MinimumDeletionsforAtMostKDistinctCharacters.rs) |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index) | [Rust](Leetcode/SmallestIndexWithDigitSumEqualtoIndex.rs) |
 | 3606 | [Coupon Code Validator](https://leetcode.com/problems/coupon-code-validator) | [Rust](Leetcode/CouponCodeValidator.rs) |
 | 3622 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product) | [Rust](Leetcode/CheckDivisibilitybyDigitSumandProduct.rs) |
