@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1156
+- [LeetCode](#leetcode) — 1157
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -1013,7 +1013,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Hard</b> (175)</summary>
+<summary><b>Hard</b> (176)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1120,6 +1120,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 2213 | [Longest Substring of One Repeating Character](https://leetcode.com/problems/longest-substring-of-one-repeating-character) | [Rust](Leetcode/LongestSubstringofOneRepeatingCharacter.rs) |
 | 2218 | [Maximum Value of K Coins From Piles](https://leetcode.com/problems/maximum-value-of-k-coins-from-piles) | [C++](Leetcode/MaximumValueofKCoinsFromPiles.cpp) |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom) | [Rust](Leetcode/NumberofFlowersinFullBloom.rs) |
+| 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string) | [Rust](Leetcode/TotalAppealofAString.rs) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path) | [Rust](Leetcode/CheckifThereIsaValidParenthesesStringPath.rs) |
 | 2290 | [Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner) | [Rust](Leetcode/MinimumObstacleRemovaltoReachCorner.rs) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement) | [Rust](Leetcode/MatchSubstringAfterReplacement.rs) |
