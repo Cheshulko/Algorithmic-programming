@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1157
+- [LeetCode](#leetcode) — 1158
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -346,7 +346,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (659)</summary>
+<summary><b>Medium</b> (660)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -430,6 +430,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | [Rust](Leetcode/FindtheDuplicateNumber.rs) |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | [Rust](Leetcode/LongestIncreasingSubsequence.rs) |
 | 310 | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees) | [Rust](Leetcode/MinimumHeightTrees.rs) |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher) | [C++](Leetcode/BulbSwitcher.cpp) |
 | 343 | [Integer Break](https://leetcode.com/problems/integer-break) | [Rust](Leetcode/IntegerBreak.rs) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | [Rust](Leetcode/TopKFrequentElements.rs) |
 | 368 | [Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset) | [C](Leetcode/LargestDivisibleSubset.c), [Rust](Leetcode/LargestDivisibleSubset.rs) |
