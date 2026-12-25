@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1158
+- [LeetCode](#leetcode) — 1159
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -346,7 +346,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Medium</b> (660)</summary>
+<summary><b>Medium</b> (661)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -475,6 +475,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 665 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array) | [C++](Leetcode/Non-decreasingArray.cpp) |
 | 669 | [Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree) | [C++](Leetcode/TrimaBinarySearchTree.cpp) |
 | 670 | [Maximum Swap](https://leetcode.com/problems/maximum-swap) | [Rust](Leetcode/MaximumSwap.rs) |
+| 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii) | [Rust](Leetcode/BulbSwitcherII.rs) |
 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | [C++](Leetcode/ValidParenthesisString.cpp), [Rust](Leetcode/ValidParenthesisString.rs) |
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection) | [Rust](Leetcode/RedundantConnection.rs) |
 | 712 | [Minimum ASCII Delete Sum for Two Strings](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings) | [Rust](Leetcode/MinimumASCIIDeleteSumforTwoStrings.rs) |
