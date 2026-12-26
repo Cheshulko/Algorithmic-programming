@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1159
+- [LeetCode](#leetcode) — 1160
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -16,7 +16,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 ## LeetCode
 
 <details>
-<summary><b>Easy</b> (322)</summary>
+<summary><b>Easy</b> (323)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -337,6 +337,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i) | [Rust](Leetcode/ConcatenateNon-ZeroDigitsandMultiplybySumI.rs) |
 | 3783 | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer) | [Rust](Leetcode/MirrorDistanceofanInteger.rs) |
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping) | [Rust](Leetcode/WeightedWordMapping.rs) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs) | [Rust](Leetcode/ToggleLightBulbs.rs) |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range) | [Rust](Leetcode/CountCommasinRange.rs) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | [Rust](Leetcode/ConstructUniformParityArrayI.rs) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | [Rust](Leetcode/FirstMatchingCharacterFromBothEnds.rs) |
