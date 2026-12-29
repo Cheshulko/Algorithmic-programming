@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1162
+- [LeetCode](#leetcode) — 1163
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -1018,7 +1018,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 </details>
 
 <details>
-<summary><b>Hard</b> (176)</summary>
+<summary><b>Hard</b> (177)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1183,6 +1183,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 3501 | [Maximize Active Section with Trade II](https://leetcode.com/problems/maximize-active-section-with-trade-ii) | [Rust](Leetcode/MaximizeActiveSectionwithTradeII.rs) |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal) | [Rust](Leetcode/MinimumOperationstoMakeElementsWithinKSubarraysEqual.rs) |
 | 3510 | [Minimum Pair Removal to Sort Array II](https://leetcode.com/problems/minimum-pair-removal-to-sort-array-ii) | [Rust](Leetcode/MinimumPairRemovaltoSortArrayII.rs) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag) | [Rust](Leetcode/MaximumProfitfromValidTopologicalOrderinDAG.rs) |
 | 3534 | [Path Existence Queries in a Graph II](https://leetcode.com/problems/path-existence-queries-in-a-graph-ii) | [C++](Leetcode/PathExistenceQueriesinaGraphII.cpp), [Rust](Leetcode/PathExistenceQueriesinaGraphII.rs) |
 | 3548 | [Equal Sum Grid Partition II](https://leetcode.com/problems/equal-sum-grid-partition-ii) | [Rust](Leetcode/EqualSumGridPartitionII.rs) |
 | 3559 | [Number of Ways to Assign Edge Weights II](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-ii) | [Rust](Leetcode/NumberofWaystoAssignEdgeWeightsII.rs) |
