@@ -210,7 +210,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations) | [Rust](Leetcode/FinalValueofVariableAfterPerformingOperations.rs) |
 | 2016 | [Maximum Difference Between Increasing Elements](https://leetcode.com/problems/maximum-difference-between-increasing-elements) | [Rust](Leetcode/MaximumDifferenceBetweenIncreasingElements.rs) |
 | 2037 | [Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone) | [Rust](Leetcode/MinimumNumberofMovestoSeaEveryone.rs) |
-| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | [Rust](Leetcode/KthDistinctStringinanArray.rs) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | [C++](Leetcode/KthDistinctStringinanArray.cpp), [Rust](Leetcode/KthDistinctStringinanArray.rs) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets) | [Rust](Leetcode/TimeNeededtoBuyTickets.rs) |
 | 2078 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors) | [Rust](Leetcode/TwoFurthestHousesWithDifferentColors.rs) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array) | [Rust](Leetcode/FindTargetIndicesAfterSortingArray.rs) |
