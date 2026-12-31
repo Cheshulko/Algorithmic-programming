@@ -188,7 +188,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) | [Rust](Leetcode/MergeStringsAlternately.rs) |
 | 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones) | [Rust](Leetcode/CheckifBinaryStringHasatMostOneSegmentofOnes.rs) |
 | 1790 | [Check if One String Swap Can Make Strings Equal](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal) | [Rust](Leetcode/CheckifOneStringSwapCanMakeStringsEqual.rs) |
-| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | [Rust](Leetcode/FindCenterofStarGraph.rs) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | [C++](Leetcode/FindCenterofStarGraph.cpp), [Rust](Leetcode/FindCenterofStarGraph.rs) |
 | 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum) | [Rust](Leetcode/MaximumAscendingSubarraySum.rs) |
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array) | [Rust](Leetcode/SignoftheProductofanArray.rs) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [Rust](Leetcode/ReplaceAllDigitswithCharacters.rs) |
