@@ -2,7 +2,7 @@
 
 Solutions to competitive programming problems, grouped by platform and difficulty.
 
-- [LeetCode](#leetcode) — 1163
+- [LeetCode](#leetcode) — 1164
 - [Codeforces](#codeforces) — 286
 - [AtCoder](#atcoder) — 73
 - [Codingame](#codingame) — 18
@@ -16,7 +16,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 ## LeetCode
 
 <details>
-<summary><b>Easy</b> (324)</summary>
+<summary><b>Easy</b> (325)</summary>
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -61,6 +61,7 @@ Solutions to competitive programming problems, grouped by platform and difficult
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | [Rust](Leetcode/ValidAnagram.rs) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | [Rust](Leetcode/AddDigits.rs) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number) | [Rust](Leetcode/MissingNumber.rs) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | [Rust](Leetcode/FirstBadVersion.rs) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three) | [Rust](Leetcode/PowerofThree.rs) |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits) | [Rust](Leetcode/CountingBits.rs) |
 | 342 | [Power of Four](https://leetcode.com/problems/power-of-four) | [C++](Leetcode/PowerofFour.cpp), [Rust](Leetcode/PowerofFour.rs) |
